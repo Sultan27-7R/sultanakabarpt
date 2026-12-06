@@ -1,0 +1,8 @@
+Website PT Corba Ijo - Profil Atlet Apip
+
+Cara membuka: klik dua kali index.html (otomatis terbuka di browser).
+
+Yang perlu diganti di index.html:
+1. Foto Apip: letakkan foto di folder gambar, lalu ganti tulisan "Tempat foto Apip" dengan   alt="Apip">
+2. Nomor WhatsApp: cari baris var WA="..." dan ganti dengan nomor asli (format 62...).
+3. Data event, hasil, statistik, dan rekor pribadi: sebagian masih contoh, ganti dengan data asli Apip.
